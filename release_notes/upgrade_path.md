@@ -6,9 +6,9 @@ This document outlines the complete upgrade history of the Xion mainnet blockcha
 
 ## Current Status
 
-- **Latest Release**: v21.0.0 (Pending deployment)
-- **Current Mainnet**: v20.0.0
-- **Recommended Version**: v20.0.0
+- **Latest Release**: v25.0.1
+- **Current Mainnet**: v25.0.1
+- **Recommended Version**: v25.0.1
 
 ## Complete Upgrade History
 
@@ -27,7 +27,8 @@ This document outlines the complete upgrade history of the Xion mainnet blockcha
 | [v18](v18.md) | [7,020,000](https://www.mintscan.io/xion/block/7020000) | [#034](../proposals/034-upgrade-v18.json) | [v18.0.2](https://github.com/burnt-labs/xion/releases/tag/v18.0.2) | ✅ Complete |
 | [v19](v19.md) | [9,150,000](https://www.mintscan.io/xion/block/9150000) | [#040](../proposals/040-upgrade-v19.json) | [v19.0.2](https://github.com/burnt-labs/xion/releases/tag/v19.0.2) | ✅ Complete |
 | [v20](v20.md) | [10,930,000](https://www.mintscan.io/xion/block/10930000) | [#044](../proposals/044-upgrade-v20.json) | [v20.0.0](https://github.com/burnt-labs/xion/releases/tag/v20.0.0) | ✅ Complete |
-| [v21](v21.md) | [12,690,000](https://www.mintscan.io/xion/block/12690000) | [#047](../proposals/047-upgrade-v21.json) | [v21.0.0](https://github.com/burnt-labs/xion/releases/tag/v21.0.0) | 🟡 Pending |
+| [v21](v21.md) | [12,690,000](https://www.mintscan.io/xion/block/12690000) | [#047](../proposals/047-upgrade-v21.json) | [v21.0.1](https://github.com/burnt-labs/xion/releases/tag/v21.0.1) | ✅ Complete |
+| [v25](v25.md) | [16,425,000](https://www.mintscan.io/xion/block/16425000) | [#048](../proposals/048-upgrade-v25.json) | [v25.0.1](https://github.com/burnt-labs/xion/releases/tag/v25.0.1) | ✅ Complete |
 
 ## Version Recommendations
 
@@ -42,7 +43,9 @@ This document outlines the complete upgrade history of the Xion mainnet blockcha
 - **v17.1.1**: Latest stable for v17 series
 - **v18.0.2**: Latest stable for v18 series
 - **v19.0.2**: Latest stable for v19 series (⚠️ v19.0.0 is deprecated)
-- **v20.0.0**: Current mainnet version
+- **v20.0.0**: Stable for v20 series
+- **v21.0.1**: Stable for v21 series
+- **v25.0.1**: Current mainnet version
 
 ### ⚠️ Deprecated Versions
 
@@ -87,4 +90,4 @@ For upgrade support and questions:
 
 ---
 
-*This document is updated with each new release. Last updated: Current as of v21.0.0 release.*
+*This document is updated with each new release. Last updated: Current as of v25.0.1 release.*
